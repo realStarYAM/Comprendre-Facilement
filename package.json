@@ -1,0 +1,13 @@
+{
+  "name": "comprendre-facilement",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Comprendre Facilement : aide à comprendre les messages difficiles, IA dans le navigateur (WebLLM + Gemma 4).",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
